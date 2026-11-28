@@ -1,0 +1,35 @@
+{
+  "id": "fizzbuzz",
+  "title": "FizzBuzz",
+  "difficulty": "easy",
+  "statement": "For every number from 1 to n, print:\n\n- Fizz if it is divisible by 3\n- Buzz if it is divisible by 5\n- FizzBuzz if it is divisible by both\n- the number itself otherwise",
+  "inputFormat": "A single integer n.",
+  "outputFormat": "n lines, one result per number from 1 to n.",
+  "tests": [
+    {
+      "in": "15\n",
+      "out": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz",
+      "sample": true
+    },
+    {
+      "in": "5\n",
+      "out": "1\n2\nFizz\n4\nBuzz",
+      "sample": true
+    },
+    {
+      "in": "3\n",
+      "out": "1\n2\nFizz"
+    },
+    {
+      "in": "1\n",
+      "out": "1"
+    }
+  ],
+  "order": 7,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

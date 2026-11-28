@@ -1,0 +1,43 @@
+{
+  "id": "nth-fibonacci",
+  "title": "Nth Fibonacci Number",
+  "difficulty": "easy",
+  "statement": "The Fibonacci sequence starts F(0) = 0, F(1) = 1, and every later term is the sum of the two before it.\n\nGiven n, print F(n). Use a loop — recursion without memoisation will be far too slow for large n.",
+  "inputFormat": "A single integer n (0 ≤ n ≤ 45).",
+  "outputFormat": "Print F(n).",
+  "tests": [
+    {
+      "in": "10\n",
+      "out": "55",
+      "sample": true
+    },
+    {
+      "in": "0\n",
+      "out": "0",
+      "sample": true
+    },
+    {
+      "in": "1\n",
+      "out": "1"
+    },
+    {
+      "in": "2\n",
+      "out": "1"
+    },
+    {
+      "in": "20\n",
+      "out": "6765"
+    },
+    {
+      "in": "45\n",
+      "out": "1134903170"
+    }
+  ],
+  "order": 8,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

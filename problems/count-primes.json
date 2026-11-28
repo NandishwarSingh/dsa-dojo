@@ -1,0 +1,43 @@
+{
+  "id": "count-primes",
+  "title": "Count Primes",
+  "difficulty": "medium",
+  "timeLimitMs": 3000,
+  "statement": "Count how many prime numbers are less than or equal to n.\n\nChecking each number one at a time is too slow for large n — use the Sieve of Eratosthenes.",
+  "inputFormat": "A single integer n (1 ≤ n ≤ 1000000).",
+  "outputFormat": "Print how many primes are ≤ n.",
+  "tests": [
+    {
+      "in": "10\n",
+      "out": "4",
+      "sample": true
+    },
+    {
+      "in": "2\n",
+      "out": "1",
+      "sample": true
+    },
+    {
+      "in": "1\n",
+      "out": "0"
+    },
+    {
+      "in": "100\n",
+      "out": "25"
+    },
+    {
+      "in": "1000\n",
+      "out": "168"
+    },
+    {
+      "in": "1000000\n",
+      "out": "78498"
+    }
+  ],
+  "order": 12,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

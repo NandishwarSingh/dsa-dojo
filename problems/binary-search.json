@@ -1,0 +1,43 @@
+{
+  "id": "binary-search",
+  "title": "Binary Search",
+  "difficulty": "medium",
+  "statement": "Given a sorted array and a target value, find the index of the target using binary search.\n\nRepeatedly halve the search range: compare the target to the middle element and discard the half it cannot be in.",
+  "inputFormat": "Line 1: n.\nLine 2: n integers in ascending order.\nLine 3: the target value.",
+  "outputFormat": "Print the 0-based index of the target, or -1 if it is not present.",
+  "tests": [
+    {
+      "in": "5\n1 3 5 7 9\n7\n",
+      "out": "3",
+      "sample": true
+    },
+    {
+      "in": "5\n1 3 5 7 9\n4\n",
+      "out": "-1",
+      "sample": true
+    },
+    {
+      "in": "1\n42\n42\n",
+      "out": "0"
+    },
+    {
+      "in": "6\n2 4 6 8 10 12\n2\n",
+      "out": "0"
+    },
+    {
+      "in": "6\n2 4 6 8 10 12\n12\n",
+      "out": "5"
+    },
+    {
+      "in": "3\n1 2 3\n100\n",
+      "out": "-1"
+    }
+  ],
+  "order": 11,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> a(n);\n    for (int i = 0; i < n; i++) cin >> a[i];\n    int target;\n    cin >> target;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    int a[100005];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &a[i]);\n    int target;\n    scanf(\"%d\", &target);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        int[] a = new int[n];\n        for (int i = 0; i < n; i++) a[i] = sc.nextInt();\n        int target = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

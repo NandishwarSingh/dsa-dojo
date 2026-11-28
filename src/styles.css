@@ -1,0 +1,46 @@
+:root { --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--hos-bg); color: var(--hos-fg); }
+
+/* --- problem list --------------------------------------------------------- */
+.page { max-width: 62rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+.list-table { margin-top: 1.5rem; }
+
+/* --- problem view: statement | editor ------------------------------------- */
+.split { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); height: 100vh; }
+.pane { min-width: 0; overflow: auto; }
+.statement {
+  padding: 1.5rem;
+  border-right: 1px solid var(--hos-border);
+  background: var(--hos-bg-sunken);
+  display: flex; flex-direction: column; gap: 1.25rem;
+}
+.prose { white-space: pre-wrap; line-height: 1.65; }
+
+.editor-pane { display: grid; grid-template-rows: auto minmax(8rem, 1fr) minmax(14rem, 40%); overflow: hidden; }
+.bar { padding: 0.75rem 1rem; border-bottom: 1px solid var(--hos-border); }
+/* CodeMirror is wrapped in an unstyled div, so percentage heights do not
+   resolve through it — stretch every layer instead. */
+.editor { overflow: hidden; display: flex; flex-direction: column; }
+.editor > * { flex: 1 1 auto; min-height: 0; }
+.editor .cm-editor { height: 100%; font-size: 13px; }
+.editor .cm-scroller { font-family: var(--mono); }
+
+.results { border-top: 1px solid var(--hos-border); overflow: auto; padding: 0 1rem 1rem; }
+.results [role="tabpanel"] { padding-top: 1rem; }
+
+/* --- io blocks ------------------------------------------------------------ */
+.io {
+  margin: 0; padding: 0.6rem 0.75rem; border-radius: 6px;
+  background: var(--hos-bg-sunken); border: 1px solid var(--hos-border-subtle);
+  font-family: var(--mono); font-size: 12.5px; line-height: 1.5;
+  white-space: pre-wrap; word-break: break-word; overflow-x: auto;
+}
+.io.err { background: var(--hos-danger-subtle); border-color: var(--hos-danger); color: var(--hos-danger-fg); }
+
+@media (max-width: 60rem) {
+  .split { grid-template-columns: 1fr; height: auto; }
+  .statement { border-right: none; border-bottom: 1px solid var(--hos-border); }
+  .editor-pane { height: 100vh; }
+}

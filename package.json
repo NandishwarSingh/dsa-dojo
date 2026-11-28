@@ -1,0 +1,28 @@
+{
+  "name": "dsa-dojo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n judge,web -c cyan,magenta \"node server/judge.mjs\" \"vite\"",
+    "judge": "node server/judge.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@codemirror/lang-cpp": "^6.0.2",
+    "@codemirror/lang-java": "^6.0.1",
+    "@uiw/react-codemirror": "^4.23.7",
+    "hosanna-ui": "link:../hosanna-ui/packages/hosanna-ui",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  },
+  "license": "GPL-3.0-or-later"
+}

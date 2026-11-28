@@ -1,0 +1,35 @@
+{
+  "id": "reverse-array",
+  "title": "Reverse an Array",
+  "difficulty": "easy",
+  "statement": "Print the elements of an array in reverse order.",
+  "inputFormat": "Line 1: n.\nLine 2: n integers.",
+  "outputFormat": "Print the n integers in reverse order, separated by single spaces.",
+  "tests": [
+    {
+      "in": "5\n1 2 3 4 5\n",
+      "out": "5 4 3 2 1",
+      "sample": true
+    },
+    {
+      "in": "1\n42\n",
+      "out": "42",
+      "sample": true
+    },
+    {
+      "in": "4\n7 7 8 9\n",
+      "out": "9 8 7 7"
+    },
+    {
+      "in": "3\n-1 0 1\n",
+      "out": "1 0 -1"
+    }
+  ],
+  "order": 4,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> a(n);\n    for (int i = 0; i < n; i++) cin >> a[i];\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    int a[100005];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &a[i]);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        int[] a = new int[n];\n        for (int i = 0; i < n; i++) a[i] = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

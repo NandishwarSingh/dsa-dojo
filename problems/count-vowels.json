@@ -1,0 +1,39 @@
+{
+  "id": "count-vowels",
+  "title": "Count the Vowels",
+  "difficulty": "easy",
+  "statement": "Count how many characters of a string are vowels (a, e, i, o, u).",
+  "inputFormat": "Line 1: n — the length of the string.\nLine 2: the string s (lowercase letters).",
+  "outputFormat": "Print a single integer — the number of vowels.",
+  "tests": [
+    {
+      "in": "5\nhello\n",
+      "out": "2",
+      "sample": true
+    },
+    {
+      "in": "11\nprogramming\n",
+      "out": "3",
+      "sample": true
+    },
+    {
+      "in": "3\nxyz\n",
+      "out": "0"
+    },
+    {
+      "in": "5\naeiou\n",
+      "out": "5"
+    },
+    {
+      "in": "6\naaaaaa\n",
+      "out": "6"
+    }
+  ],
+  "order": 5,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    string s;\n    cin >> n >> s;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    char s[100005];\n    scanf(\"%d %s\", &n, s);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        String s = sc.next();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

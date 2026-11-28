@@ -1,0 +1,43 @@
+{
+  "id": "gcd-two",
+  "title": "Greatest Common Divisor",
+  "difficulty": "easy",
+  "statement": "Compute the greatest common divisor of two positive integers.\n\nThe Euclidean algorithm is the classic approach: gcd(a, b) = gcd(b, a mod b), until b becomes 0.",
+  "inputFormat": "A single line with two integers a and b.",
+  "outputFormat": "Print a single integer — gcd(a, b).",
+  "tests": [
+    {
+      "in": "12 18\n",
+      "out": "6",
+      "sample": true
+    },
+    {
+      "in": "17 5\n",
+      "out": "1",
+      "sample": true
+    },
+    {
+      "in": "100 100\n",
+      "out": "100"
+    },
+    {
+      "in": "1 1\n",
+      "out": "1"
+    },
+    {
+      "in": "270 192\n",
+      "out": "6"
+    },
+    {
+      "in": "1000000 500000\n",
+      "out": "500000"
+    }
+  ],
+  "order": 6,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt(), b = sc.nextInt();\n\n        // your code here\n\n    }\n}\n"
+  }
+}

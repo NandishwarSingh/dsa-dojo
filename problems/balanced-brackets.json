@@ -1,0 +1,43 @@
+{
+  "id": "balanced-brackets",
+  "title": "Balanced Brackets",
+  "difficulty": "medium",
+  "statement": "A bracket string is balanced when every opening bracket is closed by the matching kind, in the right order.\n\n( ) [ ] { } is balanced. ( [ ) ] is not.\n\nA stack is the natural tool here.",
+  "inputFormat": "Line 1: n — the length of the string.\nLine 2: the string s, made only of the characters ()[]{}",
+  "outputFormat": "Print YES if the string is balanced, otherwise NO.",
+  "tests": [
+    {
+      "in": "6\n()[]{}\n",
+      "out": "YES",
+      "sample": true
+    },
+    {
+      "in": "4\n([)]\n",
+      "out": "NO",
+      "sample": true
+    },
+    {
+      "in": "2\n((\n",
+      "out": "NO"
+    },
+    {
+      "in": "6\n{[()]}\n",
+      "out": "YES"
+    },
+    {
+      "in": "2\n)(\n",
+      "out": "NO"
+    },
+    {
+      "in": "12\n{{[[(())]]}}\n",
+      "out": "YES"
+    }
+  ],
+  "order": 13,
+  "timeLimitMs": 2000,
+  "starter": {
+    "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    string s;\n    cin >> n >> s;\n\n    // your code here\n\n    return 0;\n}\n",
+    "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    int n;\n    char s[100005];\n    scanf(\"%d %s\", &n, s);\n\n    /* your code here */\n\n    return 0;\n}\n",
+    "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        String s = sc.next();\n\n        // your code here\n\n    }\n}\n"
+  }
+}
